@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="from_danya_1/from_danya_1.csproj" />
+  <Project Path="from_danya_2/from_danya_2.csproj" />
+  <Project Path="from_danya_3/from_danya_3.csproj" />
+  <Project Path="Priklad/Priklad.csproj" />
+  <Project Path="St_2/St_2.csproj" />
+  <Project Path="_4/_4.csproj" />
+  <Project Path="_5/_5.csproj" />
+  <Project Path="_6/_6.csproj" />
+</Solution>

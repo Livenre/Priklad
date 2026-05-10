@@ -1,0 +1,13 @@
+{
+  "name": "TrafficLight",
+  "version": "1.0.0",
+  "initialState": "Red",
+  "states": ["Red", "Yellow", "Green"],
+  "events": ["Next"],
+  "unknownPolicy": "error",
+  "transitions": [
+    { "from": "Red", "event": "Next", "to": "Green" },
+    { "from": "Green", "event": "Next", "to": "Yellow" },
+    { "from": "Yellow", "event": "Next", "to": "Red" }
+  ]
+}

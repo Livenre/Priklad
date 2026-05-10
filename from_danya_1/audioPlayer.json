@@ -1,0 +1,15 @@
+{
+  "name": "AudioPlayer",
+  "version": "1.0.0",
+  "initialState": "Stopped",
+  "states": ["Stopped", "Playing", "Paused"],
+  "events": ["Play", "Pause", "Stop"],
+  "unknownPolicy": "error",
+  "transitions": [
+    { "from": "Stopped", "event": "Play", "to": "Playing" },
+    { "from": "Playing", "event": "Pause", "to": "Paused" },
+    { "from": "Paused", "event": "Play", "to": "Playing" },
+    { "from": "Playing", "event": "Stop", "to": "Stopped" },
+    { "from": "Paused", "event": "Stop", "to": "Stopped" }
+  ]
+}

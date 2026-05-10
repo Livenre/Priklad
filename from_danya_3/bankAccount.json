@@ -1,0 +1,15 @@
+{
+  "name": "BankAccount",
+  "version": "1.0.0",
+  "initialState": "Active",
+  "states": ["Active", "Blocked", "Closed"],
+  "events": ["Withdraw", "Block", "Unblock", "Close"],
+  "unknownPolicy": "error",
+  "transitions": [
+    { "from": "Active", "event": "Withdraw", "to": "Active" },
+    { "from": "Active", "event": "Block", "to": "Blocked" },
+    { "from": "Blocked", "event": "Unblock", "to": "Active" },
+    { "from": "Active", "event": "Close", "to": "Closed" },
+    { "from": "Blocked", "event": "Close", "to": "Closed" }
+  ]
+}
